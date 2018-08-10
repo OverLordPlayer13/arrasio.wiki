@@ -1,0 +1,2 @@
+Welcome to the arrasio wiki!
+Arras.io has been known for a squel to Diep.io. But there are secrets... If anyone that saw an Mothership as an Developer. Then the person might be in staging that was a Mothership must've become a Mothership and accidently became a Developer, it's what I think
